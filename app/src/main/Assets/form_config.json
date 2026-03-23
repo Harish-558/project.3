@@ -1,0 +1,8 @@
+{
+  "fields": [
+    { "type": "text", "label": "First Name" },
+    { "type": "text", "label": "Last Name" },
+    { "type": "number", "label": "Age" },
+    { "type": "dropdown", "label": "Gender", "options": ["Male", "Female", "Other"] }
+  ]
+}
